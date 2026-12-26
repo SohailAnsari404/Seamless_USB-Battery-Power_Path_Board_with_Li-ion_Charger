@@ -39,8 +39,6 @@ KiCad source files are in [`KiCad`](KiCad).
 
 ## Known limitations
 - No over-discharge protection on the board, so use a protected cell.
-- The charge resistor (1.6 kΩ) sets about 625 mA, above the TP4054's 500 mA rating. It will be raised in the next revision.
-- The 300 mA regulator may not cover the ESP32's Wi-Fi current peaks.
 
 ---
 Designed by **Sohail**
