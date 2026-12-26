@@ -23,7 +23,7 @@ Two MOSFETs are used because each has a body diode. Connected source to source, 
 | Part | Function |
 |---|---|
 | 2 × DMG2301L | Back-to-back P-channel power switch |
-| AP2127K-3.3 | 3.3 V LDO, 300 mA |
+| AP2112K-3.3 | 3.3 V LDO, 600 mA |
 | TP4054 | Single-cell charger |
 | AO3400A | Drives the green "charged" LED |
 
